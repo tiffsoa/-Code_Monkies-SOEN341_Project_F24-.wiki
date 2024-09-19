@@ -5,6 +5,7 @@ It's a framework which offers both the ability to work on frontend and backend. 
 
 
 Our Roles:
+
 Valeria Rosca #40297230 : Frontend
 Tiffany Soa Andriamiharimanana #40283866: Backend
 Mohammed Janoudi #40252494: Full stack
