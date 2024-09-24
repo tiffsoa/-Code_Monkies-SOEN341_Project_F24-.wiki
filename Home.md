@@ -1,6 +1,6 @@
 ## Welcome to the -Code_Monkies-SOEN341_Project_F24- wiki!
 
-#### Why we chose Django
+### Why we chose Django
 It's a framework which offers both the ability to work on frontend and backend. Also, it has very little boilerplate and offers a very simple and intuitive way to work on a web application.
 
 
