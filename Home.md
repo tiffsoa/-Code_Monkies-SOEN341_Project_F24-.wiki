@@ -18,3 +18,7 @@ It's a framework which offers both the ability to work on frontend and backend. 
 - Joseph Keshishian #40297447: Backend
 - Samuel Richard #40262098: Backend
 - Talar Mustafa #40284214: Frontend
+
+
+
+
